@@ -2,6 +2,7 @@
 - [x] [Understanding Casbin with different Access Control Model Configurations](https://medium.com/wesionary-team/understanding-casbin-with-different-access-control-model-configurations-faebc60f6da5)
 - [ ] [managing-hierarchical-data-in-mysql](http://mikehillyer.com/articles/managing-hierarchical-data-in-mysql/)
 - [x] [Modified Preorder Tree Traversal](https://gist.github.com/tmilos/f2f999b5839e2d42d751)
+- [ ] [Beyond AR vs. VR: What is the Difference between AR vs. MR vs. VR vs. XR](https://www.interaction-design.org/literature/article/beyond-ar-vs-vr-what-is-the-difference-between-ar-vs-mr-vs-vr-vs-xr#:~:text=Augmented%20reality%20(AR)%3A%20a,a%20fully%2Dimmersive%20digital%20environment.)
 
 
 ## read books
