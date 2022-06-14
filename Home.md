@@ -4,6 +4,7 @@
 - [x] [Modified Preorder Tree Traversal](https://gist.github.com/tmilos/f2f999b5839e2d42d751)
 - [ ] [Beyond AR vs. VR: What is the Difference between AR vs. MR vs. VR vs. XR](https://www.interaction-design.org/literature/article/beyond-ar-vs-vr-what-is-the-difference-between-ar-vs-mr-vs-vr-vs-xr#:~:text=Augmented%20reality%20(AR)%3A%20a,a%20fully%2Dimmersive%20digital%20environment.)
 - [ ] [How to properly internationalize a React application using i18next](https://dev.to/adrai/how-to-properly-internationalize-a-react-application-using-i18next-3hdb)
+- [ ] [Node.js event loop architecture](https://medium.com/preezma/node-js-event-loop-architecture-go-deeper-node-core-c96b4cec7aa4)
 
 
 ## read books
