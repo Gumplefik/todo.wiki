@@ -6,6 +6,7 @@
 - [ ] [How to properly internationalize a React application using i18next](https://dev.to/adrai/how-to-properly-internationalize-a-react-application-using-i18next-3hdb)
 - [ ] [Node.js event loop architecture](https://medium.com/preezma/node-js-event-loop-architecture-go-deeper-node-core-c96b4cec7aa4)
 - [ ] [Emotional regulation: Skills, exercises, and strategies](https://www.betterup.com/blog/emotional-regulation-skills)
+- [x] [The 100% correct way to split your chunks with Webpack](https://medium.com/hackernoon/the-100-correct-way-to-split-your-chunks-with-webpack-f8a9df5b7758)
 
 
 ## read books
