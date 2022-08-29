@@ -9,6 +9,7 @@
 - [x] [The 100% correct way to split your chunks with Webpack](https://medium.com/hackernoon/the-100-correct-way-to-split-your-chunks-with-webpack-f8a9df5b7758)
 - [x] [Increase Node.js Performance with Libuv Thread Pool](https://javascript.plainenglish.io/increase-node-js-performance-with-libuv-thread-pool-ac893b7a748e)
 - [x] [Your libuv Thread Pool Size Is Too Small](https://www.sebastienvercammen.be/your-libuv-thread-pool-size-is-too-small/)
+- [x] [Bun: A Complete Overhaul of the JavaScript Ecosystem](https://www.lunasec.io/docs/blog/bun-first-look/)
 
 
 ## read books
