@@ -22,8 +22,14 @@
 
 ## novels
 - [x] 诡秘之主
+- [x] 潮骚
 - [ ] 菊与刀
 - [ ] 摄影的艺术
+- [ ] [横道世之介]
+
+## movies
+- [x] [横道世之介](https://www.bilibili.com/bangumi/media/md28230304/)
+- [ ] [情书](https://www.bilibili.com/bangumi/play/ep424759?theme=movie&spm_id_from=333.337.0.0)
 
 ## language target
 - [ ] 五十音图
