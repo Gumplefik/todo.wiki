@@ -18,6 +18,7 @@
 - [ ] [A Theory of Fun](https://www.theoryoffun.com/index.shtml)
 - [ ] [Joe Celko's Trees and Hierarchies in SQL for Smarties](https://github.com/Gumplefik/pdf/blob/master/Joe%20Celko's%20Trees%20and%20Hierarchies%20in%20SQL%20for%20Smarties%2C%20Second%20Edition.pdf)
 - [ ] [Joe Celko's SQL for Smarties](https://github.com/Gumplefik/pdf/blob/master/Joe%20Celko's%20SQL%20for%20Smarties%2C%20Fifth%20Edition%20Advanced%20SQL%20Programming.pdf)
+- [ ] [exploring-es7-decorators](https://medium.com/google-developers/exploring-es7-decorators-76ecb65fb841)
 
 
 ## novels
@@ -25,11 +26,11 @@
 - [x] 潮骚
 - [ ] 菊与刀
 - [ ] 摄影的艺术
-- [ ] [横道世之介]
+- [x] [横道世之介]
 
 ## movies
 - [x] [横道世之介](https://www.bilibili.com/bangumi/media/md28230304/)
-- [ ] [情书](https://www.bilibili.com/bangumi/play/ep424759?theme=movie&spm_id_from=333.337.0.0)
+- [x] [情书](https://www.bilibili.com/bangumi/play/ep424759?theme=movie&spm_id_from=333.337.0.0)
 
 ## language target
 - [ ] 五十音图
