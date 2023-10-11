@@ -34,3 +34,4 @@
 
 ## language target
 - [x] 五十音图
+- [ ] 日语二级
