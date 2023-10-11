@@ -33,4 +33,4 @@
 - [x] [情书](https://www.bilibili.com/bangumi/play/ep424759?theme=movie&spm_id_from=333.337.0.0)
 
 ## language target
-- [ ] 五十音图
+- [x] 五十音图
