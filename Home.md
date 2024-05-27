@@ -31,6 +31,8 @@
 ## movies
 - [x] [横道世之介](https://www.bilibili.com/bangumi/media/md28230304/)
 - [x] [情书](https://www.bilibili.com/bangumi/play/ep424759?theme=movie&spm_id_from=333.337.0.0)
+- [x] [一番街奇迹](https://movie.douban.com/subject/2125064/)
+- [ ] [本杰明·巴顿奇事(返老还童)](https://movie.douban.com/subject/1485260/)
 
 ## language target
 - [x] 五十音图
